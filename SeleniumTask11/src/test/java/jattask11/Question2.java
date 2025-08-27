@@ -90,26 +90,16 @@ public class Question2 {
 	    
 	    driver.switchTo().defaultContent();
 	    
-	    
-	    
-	    //driver.switchTo().frame(topframe);
-	    
-	    //WebElement pgtitle=driver.findElement(By.xpath("//h3"));
-	    
-	    //String pagetitle = driver.findElement(By.xpath("//h3")).getText();
-	    
-	   //String pagetitle=driver.getTitle();
+	   String pagetitle=driver.getTitle();
 	    
 	   System.out.println(driver.getTitle());
+	    	   
 	    
-
-	    //String expectedtitle="Frames";
-	    
-	    /*if (pagetitle.equals("Frames")) {
+	    if (pagetitle.equals("Frames")) {
 	    	System.out.println("Page title is verified as "+pagetitle);	    	
 	    }else {
 	    	System.out.println("page title is not verified");
-	    }*/
+	    }
 	    
 	 
 		Thread.sleep(2000);		
